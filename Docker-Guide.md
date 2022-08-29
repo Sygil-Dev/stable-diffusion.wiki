@@ -25,17 +25,18 @@ Initial installation will take some time, probably 10-20 mins depending on your 
 
 You can stop the container with `CTRL-C` and restart it later by simply running `docker compose up`
 
-Windows Setup (WIP)
+Windows Setup (WIP*)
 -------
 * Follow the guide to install [Docker Desktop WSL 2 backend](https://docs.docker.com/desktop/windows/wsl/)
 * Verify gpu support by opening WSL and running `nvidia-smi` in the command line
 
 **Make sure that your git is not converted newlines into Windows format differently from the repository**
 ```
-git config --global core.autocrlf input
+git config core.autocrlf false
+git reset --hard HEAD
 ```
 
-Please comment if you got everything running successfully and any special steps needed. 
+\* Please comment if you got everything running successfully and any special steps needed.
 
 Updating
 -------
