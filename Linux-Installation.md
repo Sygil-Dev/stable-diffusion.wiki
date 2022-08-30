@@ -1,7 +1,48 @@
 Credits for this guide: [JoshuaKimsey](https://github.com/JoshuaKimsey)
 
 
-!!! **Note:** This guide assumes you have installed Anaconda/Miniconda already, and have it set up properly. If you have not, refer back to the original guide for links to install Miniconda on your system. You need to be able to run `conda env` commands, if you are able to do so then you're good to go.
+# ULTIMATE STABLE DIFFUSION GUI ON LINUX GUIDE
+
+### The definitive Stable Diffusion experience ™ Now 100% Linux Compatible!
+#### Created by [Joshua Kimsey](https://github.com/JoshuaKimsey)
+
+#### Based on: [GUITARD](https://rentry.org/guitard) by [hlky](https://github.com/hlky)
+(Please refer to there if something breaks or updates in Stable Diffusion itself, I will try to keep this guide updated as necessary)<-**
+
+## Features
+- Automates the process of installing and running the hlky fork of Stable Diffusion for Linux-based OS users.
+- Handles updating from the hlky fork automatically if the users wishes to do so.
+- Allows the user to decide whether to run the Standard or Optimized forms of Ultimate Stable Diffusion.
+
+## Change Log
+
+* Version 1.5: 
+	- Added: Ability to load previously used parameters, speeding up launch times.
+	- Added: Foundations for loading in new Stable Diffusion AI Models once that becomes a reality.
+	- Changed: Cleaned up script code significantly.
+
+* Version 1.4: 
+	- Added: Choice to launch hlky's Ultimate Stable Diffusion using Standard mode for faster inference or Optimized mode for lower VRAM usage.
+	- Fixed: Significantly cleaned up code and made things prettier when running the script.
+	- Removed: Now unnecessary code for basuljindal's Optimized SD, now that hlky's version supports it instead.
+
+* Version 1.3: 
+	- ~~Added: Foundation for choosing which version of Stable Diffusion you would like to install and run, Ultimate or Optimized.~~
+	- Fixed: Code layout using functions now.
+	- Broken: Optimized won't install correctly and I'm not sure why, currently a WIP. (Update: No Longer an issue)
+
+* Version 1.2: 
+	- Added the ability to choose to update from the hlky SD repo at the start of the script. 
+	- Fixed potential env naming issue in generated script. Please delete your `linux-setup.sh` file inside of the stable-diffusion directory before running the new script
+
+* Version 1.1: 
+	- Added support for realESRGAN feature added to the hlky GitHub repo
+
+* Version 1.0: Initial Release
+
+## Initial Start Guide
+
+**Note:** This guide assumes you have installed Anaconda/Miniconda already, and have it set up properly. If you have not, refer back to the original guide for links to install Miniconda on your system. You need to be able to run `conda env` commands, if you are able to do so then you're good to go.
  
 **Step 1:** Create a folder/directory on your system and place this [script](https://github.com/JoshuaKimsey/Linux-StableDiffusion-Script/blob/main/linux-sd.sh) in it, named `linux-sd.sh`. This directory will be where the files for Stable Diffusion will be downloaded.
 
@@ -12,12 +53,14 @@ Credits for this guide: [JoshuaKimsey](https://github.com/JoshuaKimsey)
 **Step 4:** Run the script with `./linux-sd.sh`, it will begin by cloning [hlky's Github Repo](https://github.com/hlky/stable-diffusion) to the directory the script is located in. The cloned `stable-diffusion` directory will be renamed to `ultimate-stable-diffusion` to avoid any naming confusion. 
 
 **Step 5:** The script will pause and ask that you move/copy the downloaded 1.4 AI models to a newly created, **temporary** directory called `Models`. Press Enter once you have done so to continue.
-==If you are running low on storage space, you can just move the 1.4 AI models file directly to this directory, it will not be deleted, simply moved and renamed. However my personal suggestion is to just **copy** it to the Models folder, in case you desire to delete and rebuild your Ultimate Stable Diffusion build again.==
+
+**If you are running low on storage space, you can just move the 1.4 AI models file directly to this directory, it will not be deleted, simply moved and renamed. However my personal suggestion is to just **copy** it to the Models folder, in case you desire to delete and rebuild your Ultimate Stable Diffusion build again.**
 
 **Step 6:** The script will then proceed to generate the Conda environment for the project. It will be created using the name `lsd` (not a mistake ;) ), which is short for `Linux Stable Diffusion`.
-==If a Conda environment of this name already exists, it will ask you before deleting it. If you do not wish to continue, press `CTRL-C` to exit the program. Otherwise, press Enter to continue.==
 
-==Building the Conda environment may take upwards of 15 minutes, depending on your network connection and system specs. This is normal, just leave it be and let it finish.==
+**If a Conda environment of this name already exists, it will ask you before deleting it. If you do not wish to continue, press `CTRL-C` to exit the program. Otherwise, press Enter to continue.**
+
+**Building the Conda environment may take upwards of 15 minutes, depending on your network connection and system specs. This is normal, just leave it be and let it finish.**
 
 **Step 7:** Once the Conda environment has been created successfully, GFPGAN and realESRGAN models will be downloaded and placed in their correct location automatically.
 
@@ -26,6 +69,24 @@ Credits for this guide: [JoshuaKimsey](https://github.com/JoshuaKimsey)
 	- Optimized: Slower inference times (roughly 1/3rd the speed based on my testing), but only needs 4GB of VRAM to function.
 
 **Step 8:** After this, the last step is the script will, at first launch, generate another script within the `ultimate-stable-diffusion` directory, which will be called via BASH in interactive mode to launch Stable Diffusion itself. This is necessary due to oddities with how Conda handles being executed from scripts. This second script launches the python file that begins to run the web gui for Ultimate Stable Diffusion.
-==On first launch this process may take a bit longer, but shouldn't take as long as building the Conda environment did.==
+
+**On first launch this process may take a bit longer than on successive runs, but shouldn't take as long as building the Conda environment did.**
 
 **Step 9:** I everything has gone successfully, you should see `Running on local URL:  http://localhost:7860/` in your Terminal. Copy that and open it in your browser and you should now have access to the Gradio interface for Stable Diffusion! Generated images will be located in the `outputs` directory inside of `ultimate-stable-diffusion`. Enjoy the definitive Ultimate Stable Diffusion Experience on Linux! :)
+
+## Ultimate Stable Diffusion Customizations
+
+When running the script again after the initial use, the user will be presented with a choice to run Ultimate Stable Diffusion with the last used parameters used to launch it. If the user chooses `Yes`, then all customization steps will be skipped, save for asking the user if they wish to launch in `Standard` or `Optimized` mode.
+**Note: The mode choice will likely be moved to the customization section at some point.**
+
+If the user choose to Customize their setup, then they will be presented with these options on how to customize their Ultimate Stable Diffusion setup:
+
+- Update hlky's Stable Diffusion fork from the GitHub Repo
+- Load a new Stable Diffusion AI Model **Currently Disabled. Will be enabled once multiple Stable Diffusion AI Models becomes a reality.**
+- Choose Standard or Optimized mode
+
+### Refer back to the original [guide](https://rentry.org/guitard) for useful tips and links to other resources that can improve your Stable Diffusion experience
+
+## Planned Additions
+- Investigate ways to handle Anaconda/Miniconda automatic installation on a user's system.
+- Figure out a way to make closing Ultimate SD smoother, currently requires spamming CTRL-C several times.
