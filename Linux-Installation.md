@@ -16,6 +16,10 @@ Credits for this guide: [JoshuaKimsey](https://github.com/JoshuaKimsey)
 
 ## Change Log
 
+* Version 1.6:
+        - Added: Improved startup procedure to speed up start to launch times
+        - Fixed: Potential updating issue with the environment.yaml file
+
 * Version 1.5: 
 	- Added: Ability to load previously used parameters, speeding up launch times.
 	- Added: Foundations for loading in new Stable Diffusion AI Models once that becomes a reality.
@@ -76,8 +80,7 @@ Credits for this guide: [JoshuaKimsey](https://github.com/JoshuaKimsey)
 
 ## Ultimate Stable Diffusion Customizations
 
-When running the script again after the initial use, the user will be presented with a choice to run Ultimate Stable Diffusion with the last used parameters used to launch it. If the user chooses `Yes`, then all customization steps will be skipped, save for asking the user if they wish to launch in `Standard` or `Optimized` mode.
-**Note: The mode choice will likely be moved to the customization section at some point.**
+When running the script again after the initial use, the user will be presented with a choice to run Ultimate Stable Diffusion with the last used parameters used to launch it. If the user chooses `Yes`, then all customization steps will be skipped and Ultimate Stable Diffusion will launch.
 
 If the user choose to Customize their setup, then they will be presented with these options on how to customize their Ultimate Stable Diffusion setup:
 
