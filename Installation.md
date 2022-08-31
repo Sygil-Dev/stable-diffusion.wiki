@@ -4,7 +4,7 @@ You will need administrator privileges for installing Miniconda and the setup sc
 1. Download and extract this repo.
 2. Download the model checkpoint. (e.g. from huggingface)
 3. Place the model into 'models\ldm\stable-diffusion-v1' and rename it to 'model.ckpt'.
-4. Download and install [Miniconda 3](https://docs.conda.io/en/latest/miniconda.html) [Miniconda3 Windows 64-bit](https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe) [Miniconda3 Windows 32-bit](https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86.exe)
+4. Download and install [Miniconda 3](https://docs.conda.io/en/latest/miniconda.html), [Miniconda3 Windows 64-bit](https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86_64.exe), or [Miniconda3 Windows 32-bit](https://repo.anaconda.com/miniconda/Miniconda3-latest-Windows-x86.exe)
 ### Make sure you install Miniconda **for all users.**
 5. Double click **webui.cmd** or _webuildm.cmd_
 
