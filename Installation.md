@@ -8,9 +8,9 @@ You will need administrator privileges for installing Miniconda and the setup sc
 ### Make sure you install Miniconda **for all users.**
 5. Double click **webui.cmd** or _webuildm.cmd_
 
-### **webui.cmd** or _webuildm.cmd_? how I know?
+### **webui.cmd** or _webuildm.cmd_? How I know?
 * If you followed the _external guide_ that references this repo you will have been told to open the _environment.yaml_ file and change the name from _ldm_ to **ldo**
-* This is to help avoid **conflicts **with any existing _stable-diffusion_ environments you may have
+* This is to help avoid **conflicts** with any existing _stable-diffusion_ environments you may have
 * **webui.cmd** is set up for an environment called **ldo**
 * _webuildm.cmd_ is set up for an environment called _ldm_ (the same as what the _environment.yaml_ is called originally)
 * If your environment is called **ldo** double click **webui.cmd**
