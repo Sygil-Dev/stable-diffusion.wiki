@@ -7,7 +7,7 @@ Credits for this guide: [JoshuaKimsey](https://github.com/JoshuaKimsey)
 #### Created by [Joshua Kimsey](https://github.com/JoshuaKimsey)
 
 #### Based on: [GUITARD](https://rentry.org/guitard) by [hlky](https://github.com/hlky)
-(Please refer to there if something breaks or updates in Stable Diffusion itself, I will try to keep this guide updated as necessary)<-**
+(Please refer to there if something breaks or updates in Stable Diffusion itself, I will try to keep this guide updated as necessary)
 
 ## Features
 - Automates the process of installing and running the hlky fork of Stable Diffusion for Linux-based OS users.
