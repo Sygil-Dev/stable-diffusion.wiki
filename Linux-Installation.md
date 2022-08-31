@@ -16,9 +16,10 @@ Credits for this guide: [JoshuaKimsey](https://github.com/JoshuaKimsey)
 
 ## Change Log
 
-* Version 1.6:
-        - Added: Improved startup procedure to speed up start to launch times
-        - Fixed: Potential updating issue with the environment.yaml file
+* Version 1.6: 
+	- Added: Improved startup procedure to speed up start to launch times
+	- Fixed: Potential updating issue with the environment.yaml file
+        
 
 * Version 1.5: 
 	- Added: Ability to load previously used parameters, speeding up launch times.
