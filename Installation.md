@@ -1,4 +1,4 @@
-# Installation guide 
+# Windows - step by step Installation guide 
 > Big thanks to Arkitecc#0339 from the Stable Diffusion discord for the original guide (support them [here](https://ko-fi.com/arkitecc))
 
 # Initial Setup 
