@@ -1,3 +1,7 @@
+**This page describes Windows installation.
+[To install on Linux, see this page.](https://github.com/hlky/stable-diffusion/wiki/Linux-Installation)
+[To install on Colab, see Altryne's notebook.](https://github.com/altryne/sd-webui-colab)**
+
 # Windows - step by step Installation guide 
 > Big thanks to Arkitecc#0339 from the Stable Diffusion discord for the original guide (support them [here](https://ko-fi.com/arkitecc))
 
