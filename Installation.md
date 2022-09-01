@@ -80,7 +80,7 @@ There are three more models that we need to download in order to get the most ou
 * Download the models from [here](https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth) and [here](https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.2.4/RealESRGAN_x4plus_anime_6B.pth) and save them both into this folder:  `/stable-diffusion/src/realesrgan/experiments/pretrained_models`
  
 * Next, in the `/stable-diffusion/` folder, you’ll see two files named `webui.cmd` and `webuildm.cmd`. 
-> Use `webui.cdm` if this is your first install , `webuildm.cdm` is for folks who had earlier versions or different versions and are moving to this one and have the `ldm` named conda environment
+> Use `webui.cmd` if this is your first install , `webuildm.cmd` is for folks who had earlier versions or different versions and are moving to this one and have the `ldm` named conda environment
 
 * **webui.cmd is the main script you'll always run**. After it finishes initializing it’ll spit out a localhost link: [http://localhost:7860](http://localhost:7860) that you can copy and paste into your web browser to start dreaming with! 
 
