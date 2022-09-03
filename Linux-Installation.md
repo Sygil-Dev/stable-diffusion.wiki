@@ -22,6 +22,7 @@ Credits for this guide: [JoshuaKimsey](https://github.com/JoshuaKimsey)
 	- Added: New arguments manager for `relauncher.py`.
 	- Added: Handling for LDSR upsclaer setup.
 	- Changed: Significantly cleaned up menu options for handling customization.
+    - Version 1.7.1: Changed repo updating to be less prone to issues
 
 * Version 1.6: 
 	- Added: Improved startup procedure to speed up start to launch times
