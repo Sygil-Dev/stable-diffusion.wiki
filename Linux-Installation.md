@@ -105,4 +105,3 @@ If the user choose to Customize their setup, then they will be presented with th
 
 ## Planned Additions
 - Investigate ways to handle Anaconda/Miniconda automatic installation on a user's system.
-- Figure out a way to make closing Ultimate SD smoother, currently requires spamming CTRL-C several times.
