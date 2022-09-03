@@ -16,10 +16,16 @@ Credits for this guide: [JoshuaKimsey](https://github.com/JoshuaKimsey)
 
 ## Change Log
 
+**PLEASE NOTE: In order to upgrade to version 1.7 or later of this script, you must delete your pre-existing `ultimate-stable-diffusion` folder and do a clean re-install using the script. You can copy your `outputs` folder in there to save it elsewhere and then add it back once the re-install is done. Also, make sure your original 1.4 models are saved somewhere, or else you will need to re-download them from Hugging Face. The models file can be found in `ultimate-stable-diffusion/models/ldm/stablediffusion-v1/Model.ckpt`, if you do not have them saved elsewhere. Rename it to `sd-v1-4.ckpt` to make them work as expected with the script.**
+
+* Version 1.7:
+	- Added: New arguments manager for `relauncher.py`.
+	- Added: Handling for LDSR upsclaer setup.
+	- Changed: Significantly cleaned up menu options for handling customization.
+
 * Version 1.6: 
 	- Added: Improved startup procedure to speed up start to launch times
 	- Fixed: Potential updating issue with the environment.yaml file
-        
 
 * Version 1.5: 
 	- Added: Ability to load previously used parameters, speeding up launch times.
@@ -46,8 +52,9 @@ Credits for this guide: [JoshuaKimsey](https://github.com/JoshuaKimsey)
 * Version 1.0: Initial Release
 
 ## Initial Start Guide
+**Note:** This guide assumes you have installed Anaconda already, and have it set up properly. If you have not, please visit the [Anaconda](https://www.anaconda.com/products/distribution) website to download the file for your system and install it.
 
-**Note:** This guide assumes you have installed Anaconda/Miniconda already, and have it set up properly. If you have not, refer back to the original guide for links to install Miniconda on your system. You need to be able to run `conda env` commands, if you are able to do so then you're good to go.
+**WARNING: Multiple Linux users have reported issues using this script, and potentially Stable Diffusion in general, with Miniconda. As such, I can not recommend using it due to these issues with unknown causes. Please use the full release of Anaconda instead.**
  
 **Step 1:** Create a folder/directory on your system and place this [script](https://github.com/JoshuaKimsey/Linux-StableDiffusion-Script/blob/main/linux-sd.sh) in it, named `linux-sd.sh`. This directory will be where the files for Stable Diffusion will be downloaded.
 
@@ -67,17 +74,22 @@ Credits for this guide: [JoshuaKimsey](https://github.com/JoshuaKimsey)
 
 **Building the Conda environment may take upwards of 15 minutes, depending on your network connection and system specs. This is normal, just leave it be and let it finish.**
 
-**Step 7:** Once the Conda environment has been created successfully, GFPGAN and realESRGAN models will be downloaded and placed in their correct location automatically.
+**Step 7:** Once the Conda environment has been created successfully, GFPGAN, realESRGAN, and LDSR upscaler models will be downloaded and placed in their correct location automatically.
 
-**Step 8:** Next, the script will ask the user whether they wish to launch Ultimate Stable Diffusion in Standard or Optimized mode. This enables Linux users to easily take advantage of the options hlky added to their fork for this. The differences between the two modes are as follows:
-	- Standard: Faster inference time, but requires 6GB of VRAM minimum, possibly upwards of 8.
-	- Optimized: Slower inference times (roughly 1/3rd the speed based on my testing), but only needs 4GB of VRAM to function.
+**Step 8:** Next, the script will ask if you wish to customize any of the launch arguments for Ultimate Stable Diffusion. IF yes, then a series of options will be presented to the user:
+	- Use the CPU for Extra Upscaler Models to save on VRAM
+	- Automatically open a new browser window or tab on first launch
+	- Use Optimized mode for Ultimate Stable Diffusion, which only requires 4GB of VRAM at the cost of speed
+	- Use Optimized Turbo which uses more VRAM than regular optimized, but is faster (Incompatible with regular optimized mode)
+	- Open a public xxxxx.gradi.app URL to share your interface with others
 
-**Step 8:** After this, the last step is the script will, at first launch, generate another script within the `ultimate-stable-diffusion` directory, which will be called via BASH in interactive mode to launch Stable Diffusion itself. This is necessary due to oddities with how Conda handles being executed from scripts. This second script launches the python file that begins to run the web gui for Ultimate Stable Diffusion.
+The user will have the ability to set these to yes or no using the menu choices.
+
+**Step 9:** After this, the last step is the script will, at first launch, generate another script within the `ultimate-stable-diffusion` directory, which will be called via BASH in interactive mode to launch Stable Diffusion itself. This is necessary due to oddities with how Conda handles being executed from scripts. This second script launches the python file that begins to run the web gui for Ultimate Stable Diffusion.
 
 **On first launch this process may take a bit longer than on successive runs, but shouldn't take as long as building the Conda environment did.**
 
-**Step 9:** I everything has gone successfully, you should see `Running on local URL:  http://localhost:7860/` in your Terminal. Copy that and open it in your browser and you should now have access to the Gradio interface for Stable Diffusion! Generated images will be located in the `outputs` directory inside of `ultimate-stable-diffusion`. Enjoy the definitive Ultimate Stable Diffusion Experience on Linux! :)
+**Step 10:** I everything has gone successfully, you should see `Running on local URL:  http://localhost:7860/` in your Terminal. Copy that and open it in your browser and you should now have access to the Gradio interface for Stable Diffusion! Generated images will be located in the `outputs` directory inside of `ultimate-stable-diffusion`. Enjoy the definitive Ultimate Stable Diffusion Experience on Linux! :)
 
 ## Ultimate Stable Diffusion Customizations
 
@@ -86,8 +98,8 @@ When running the script again after the initial use, the user will be presented 
 If the user choose to Customize their setup, then they will be presented with these options on how to customize their Ultimate Stable Diffusion setup:
 
 - Update hlky's Stable Diffusion fork from the GitHub Repo
-- Load a new Stable Diffusion AI Model **Currently Disabled. Will be enabled once multiple Stable Diffusion AI Models becomes a reality.**
-- Choose Standard or Optimized mode
+- Load a new Stable Diffusion AI Model ==Currently Disabled. Will be enabled once multiple Stable Diffusion AI Models becomes a reality.==
+- Customize the launch arguments for Ultimate Stable Diffusion (See Above)
 
 ### Refer back to the original [guide](https://rentry.org/guitard) for useful tips and links to other resources that can improve your Stable Diffusion experience
 
